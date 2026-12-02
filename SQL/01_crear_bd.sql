@@ -2,8 +2,8 @@ CREATE DATABASE SLOT_SERVICE_LOG;
 GO
 USE SLOT_SERVICE_LOG; 
 
-CREATE TABLE MAQUINAS(
-    serie varchar(15) PRIMARY KEY,
+CREATE TABLE maquinas(
+    serie varchar(15) CONSTRAINT PK_maquinas PRIMARY KEY,
     asset INT NOT NULL,
     proveedor VARCHAR(15) NOT NULL,
     modelo VARCHAR(20) NOT NULL,
